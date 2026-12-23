@@ -1250,6 +1250,94 @@ its2_PCoA_df <- its2_df
 its2_PCoA_df$PCo1 <- its2_PCoA$points[, 1]
 its2_PCoA_df$PCo2 <- its2_PCoA$points[, 2]
 
+####6g. Supplementary Figure: ITS2 PCoA by health state, lineage and site####
+# Plots the PCoA already computed in 6b (its2_PCoA, its2_PCoA_pctexp, its2_PCoA_df) and
+# labels each panel with the PERMANOVA result reported in Results 3.3:
+#   health state and lineage = marginal test, permutations within site (its2_PERMAOV_marg)
+#   site                     = sequential test, unrestricted permutations (its2_PERMAOV)
+# Needs: tidyverse, patchwork (both loaded at the top of this script).
+
+# Site labels, north-to-south order and shapes (same shapes as Figs 2 and 4)
+site_lab_map <- c("Lagoon_Reef"           = "CBC Lagoon Reef",
+                  "cbc_house_reef"        = "CBC House Reef",
+                  "cbc_30_South"          = "CBC 30 South",
+                  "south_reef_30_North"   = "South Reef 30 North",
+                  "south_reef_60_central" = "South Reef 60 Central")
+site_shapes_its2 <- c("CBC Lagoon Reef"       = 15,   # square
+                      "CBC House Reef"        = 17,   # triangle
+                      "CBC 30 South"          = 16,   # circle
+                      "South Reef 30 North"   = 3,    # plus
+                      "South Reef 60 Central" = 7)    # boxed X
+# Light = north, dark = south (darker than the Fig 1 greys so points show on white)
+site_cols_pcoa <- c("CBC Lagoon Reef"       = "#bdbdbd",
+                    "CBC House Reef"        = "#969696",
+                    "CBC 30 South"          = "#737373",
+                    "South Reef 30 North"   = "#525252",
+                    "South Reef 60 Central" = "#000000")
+health_cols_pts <- c("Healthy" = col_healthy, "Diseased" = "burlywood3")  # as in 16S Fig 4
+lin_cols_pcoa   <- c("1" = col_L1, "2" = col_L2)
+
+pcoa_df <- its2_PCoA_df %>%
+  mutate(Site         = factor(unname(site_lab_map[as.character(site)]), levels = names(site_shapes_its2)),
+         health_state = factor(health_state, levels = c("Healthy", "Diseased")),
+         lineage      = factor(lineage, levels = c("1", "2")))
+stopifnot(!anyNA(pcoa_df$Site), !anyNA(pcoa_df$health_state), !anyNA(pcoa_df$lineage))
+
+pco1_lab_its2 <- sprintf("PCo1 (%.1f%% VE)", its2_PCoA_pctexp[1])
+pco2_lab_its2 <- sprintf("PCo2 (%.1f%% VE)", its2_PCoA_pctexp[2])
+
+# "F = , R2 = , p = " for one term of an adonis2 table
+perm_lab <- function(tab, term) {
+  tab <- as.data.frame(tab)
+  sprintf("F = %.2f, R\u00b2 = %.2f, p = %.3f", tab[term, "F"], tab[term, "R2"], tab[term, "Pr(>F)"])
+}
+
+# Same axis limits in every panel
+pco1_lim <- c(-1.3, 1.3)   # wide enough for the health/lineage ellipses; adjust if needed
+pco2_lim <- c(-0.7, 0.9)
+
+its2_pcoa_panel <- function(colour_var, colour_vals, colour_labs, legend_title, subtitle,
+                            ellipses = TRUE) {
+  p <- ggplot(pcoa_df, aes(x = PCo1, y = PCo2)) +
+    geom_hline(yintercept = 0, linetype = "dashed", colour = "black") +
+    geom_vline(xintercept = 0, linetype = "dashed", colour = "black")
+  # 95% t-distribution ellipses per group (off for site: 6-18 colonies per site)
+  if (ellipses) p <- p + stat_ellipse(aes(colour = .data[[colour_var]]), type = "t", level = 0.95,
+                                      linewidth = 0.5, show.legend = FALSE)
+  p +
+    geom_point(aes(colour = .data[[colour_var]], shape = Site), size = 2) +
+    scale_colour_manual(values = colour_vals, labels = colour_labs, name = legend_title) +
+    scale_shape_manual(values = site_shapes_its2, name = "Site") +
+    coord_cartesian(xlim = pco1_lim, ylim = pco2_lim) +
+    labs(x = pco1_lab_its2, y = pco2_lab_its2, subtitle = subtitle) +
+    theme(panel.grid = element_blank(),
+          panel.background = element_blank(),
+          panel.border = element_rect(fill = NA, colour = "black"),
+          axis.ticks = element_line(colour = "black"),
+          axis.text = element_text(colour = "black", size = 10),
+          axis.title = element_text(colour = "black", size = 11),
+          plot.subtitle = element_text(size = 9),
+          legend.key = element_blank(),
+          legend.position = "bottom",
+          legend.direction = "vertical")
+}
+
+p_pcoa_health <- its2_pcoa_panel("health_state", health_cols_pts, waiver(), "Health state",
+                                 perm_lab(its2_PERMAOV_marg, "health_state"))
+p_pcoa_lineage <- its2_pcoa_panel("lineage", lin_cols_pcoa, c("1" = "Lineage 1", "2" = "Lineage 2"),
+                                  "Lineage", perm_lab(its2_PERMAOV_marg, "lineage"))
+p_pcoa_site <- its2_pcoa_panel("Site", site_cols_pcoa, waiver(), "Site",
+                               perm_lab(its2_PERMAOV, "site"), ellipses = FALSE)
+
+supp_fig_its2_pcoa <- (p_pcoa_health | p_pcoa_lineage | p_pcoa_site) +
+  plot_annotation(tag_levels = "A")
+supp_fig_its2_pcoa
+
+ggsave("suppfig_its2_pcoa.png", supp_fig_its2_pcoa,
+       width = 11, height = 5, units = "in", dpi = 600, bg = "white")
+
+
+
 ####6c. Alpha diversity (Shannon index, DIV level)####
 its2_shan <- estimate_richness(ps_stats, measures = "Shannon")
 its2_shan_df <- cbind(data.frame(sample_data(ps_stats)), its2_shan)

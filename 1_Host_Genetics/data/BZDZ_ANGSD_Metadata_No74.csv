@@ -1,0 +1,86 @@
+SampleID,bam,Project,Species,TechReps,Clones,alignment_rate,file_size,lane,remove_lowquality,techrep_to_remove,clone_to_remove,Site,Actual_depth,lineage,region,health_state
+BZ3,29_S29_L001_R1_001_ACCA.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,88.26,NA,2,NA,NA,NA,cbc 30 South,9.9,2,Belize,D
+BZ2,29_S29_L001_R1_001_AGAC.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,90.57,NA,2,NA,NA,NA,cbc 30 South,10,2,Belize,H
+BZ4,29_S29_L001_R1_001_AGTG.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,90.68,NA,2,NA,NA,NA,cbc 30 South,9.9,2,Belize,D
+BZ5,29_S29_L001_R1_001_CATC.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,90.16,NA,2,NA,NA,NA,cbc 30 South,9.9,2,Belize,H
+BZ9,29_S29_L001_R1_001_CTAC.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,88.19,NA,2,NA,NA,NA,cbc 30 South,10.4,2,Belize,D
+BZ12,29_S29_L001_R1_001_GACT.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,90.21,NA,2,NA,NA,NA,cbc 30 South,10.4,2,Belize,H
+BZ7,29_S29_L001_R1_001_TCAG.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,90.4,NA,2,NA,NA,NA,cbc 30 South,10.5,2,Belize,D
+BZ1,29_S29_L001_R1_001_TGGT.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,81.23,NA,2,NA,NA,NA,cbc 30 South,9.8,1,Belize,D
+BZ10,29_S29_L001_R1_001_TGTC.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,90.84,NA,2,NA,NA,NA,cbc 30 South,10.4,2,Belize,H
+BZ15,30_S30_L001_R1_001_ACCA.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,88.65,NA,2,NA,NA,NA,cbc 30 South,10.2,2,Belize,D
+BZ14,30_S30_L001_R1_001_AGAC.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,85,NA,2,NA,NA,NA,cbc 30 South,10.2,2,Belize,H
+BZ16,30_S30_L001_R1_001_AGTG.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,90.53,NA,2,NA,NA,NA,cbc 30 South,10.1,2,Belize,D
+BZ17,30_S30_L001_R1_001_CATC.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,87.56,NA,2,NA,NA,NA,cbc 30 South,10.1,2,Belize,H
+BZ21,30_S30_L001_R1_001_CTAC.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,85.7,NA,2,NA,NA,NA,south reef 30 North,9.2,2,Belize,D
+BZ24,30_S30_L001_R1_001_GACT.nosymbio.fastq.bam,BZDZ,SSID,NA,18,67.37,NA,2,NA,NA,y,south reef 30 North,9.1,2,Belize,H
+BZ20,30_S30_L001_R1_001_GCTT.nosymbio.fastq.bam,BZDZ,SSID,NA,18,89.85,NA,2,NA,NA,NA,south reef 30 North,9.3,2,Belize,H
+BZ18,30_S30_L001_R1_001_GTGA.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,90.4,NA,2,NA,NA,NA,cbc 30 South,10.3,2,Belize,H
+BZ22,30_S30_L001_R1_001_TGTC.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,87.3,NA,2,NA,NA,NA,south reef 30 North,9.5,2,Belize,H
+BZ27,31_S31_L001_R1_001_ACCA.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,36.4,NA,2,NA,NA,NA,south reef 30 North,7.9,2,Belize,D
+BZ26,31_S31_L001_R1_001_AGAC.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,90.57,NA,2,NA,NA,NA,south reef 30 North,10.1,2,Belize,H
+BZ28,31_S31_L001_R1_001_AGTG.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,88.32,NA,2,NA,NA,NA,south reef 30 North,9.9,1,Belize,D
+BZ29,31_S31_L001_R1_001_CATC.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,90.92,NA,2,NA,NA,NA,south reef 30 North,10.1,2,Belize,H
+BZ34,31_S31_L001_R1_001_CTAC.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,74.86,NA,2,NA,NA,NA,cbc house reef,3.3,1,Belize,H
+BZ31,31_S31_L001_R1_001_GTGA.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,90.48,NA,2,NA,NA,NA,south reef 30 North,10.5,2,Belize,D
+BZ23,31_S31_L001_R1_001_TCAC.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,90.67,NA,2,NA,NA,NA,south reef 30 North,9.3,2,Belize,D
+BZ25,31_S31_L001_R1_001_TGGT.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,88.42,NA,2,NA,NA,NA,south reef 30 North,10.1,1,Belize,D
+BZ41,32_S32_L001_R1_001_ACCA.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,85.52,NA,2,NA,NA,NA,Lagoon Reef,5.8,1,Belize,D
+BZ40,32_S32_L001_R1_001_AGAC.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,86.85,NA,2,NA,NA,NA,Lagoon Reef,6.1,2,Belize,H
+BZ42,32_S32_L001_R1_001_AGTG.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,86.42,NA,2,NA,NA,NA,Lagoon Reef,5.8,2,Belize,H
+BZ43,32_S32_L001_R1_001_CATC.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,88.81,NA,2,NA,NA,NA,Lagoon Reef,6.1,1,Belize,D
+BZ47,32_S32_L001_R1_001_CTAC.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,85.96,NA,2,NA,NA,NA,Lagoon Reef,5.6,2,Belize,D
+BZ46,32_S32_L001_R1_001_GCTT.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,90.38,NA,2,NA,NA,NA,Lagoon Reef,6.7,2,Belize,H
+BZ44,32_S32_L001_R1_001_GTGA.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,90.9,NA,2,NA,NA,NA,Lagoon Reef,6.1,2,Belize,H
+BZ38,32_S32_L001_R1_001_TGGT.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,88.04,NA,2,NA,NA,NA,cbc house reef,3.9,1,Belize,H
+BZ53,33_S33_L001_R1_001_ACCA.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,84.63,NA,2,NA,NA,NA,south reef 60 central,14.6,2,Belize,D
+BZ52,33_S33_L001_R1_001_AGAC.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,87.17,NA,2,NA,NA,NA,Lagoon Reef,6.2,1,Belize,H
+BZ54,33_S33_L001_R1_001_AGTG.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,89.75,NA,2,NA,NA,NA,south reef 60 central,14.02,2,Belize,H
+BZ55,33_S33_L001_R1_001_CATC.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,90.61,NA,2,NA,NA,NA,south reef 60 central,13.5,2,Belize,D
+BZ59,33_S33_L001_R1_001_CTAC.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,79.33,NA,2,NA,NA,NA,cbc house reef,3.9,2,Belize,H
+BZ58,33_S33_L001_R1_001_GCTT.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,62.2,NA,2,NA,NA,NA,south reef 60 central,13.7,2,Belize,H
+BZ56,33_S33_L001_R1_001_GTGA.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,90.43,NA,2,NA,NA,NA,south reef 60 central,14.1,2,Belize,H
+BZ33,33_S33_L001_R1_001_TCAC.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,88.96,NA,2,NA,NA,NA,cbc house reef,3.4,1,Belize,D
+BZ57,33_S33_L001_R1_001_TCAG.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,90.36,NA,2,NA,NA,NA,south reef 60 central,13.4,2,Belize,D
+BZ51,33_S33_L001_R1_001_TGGT.nosymbio.fastq.bam,BZDZ,SSID,NA,NA,86,NA,2,NA,NA,NA,Lagoon Reef,6.1,1,Belize,D
+BZ27,NEW10_S10_L001_R1_001_TCAG.nosymbio.fastq.bam,BZDZ,SSID,,,94.18,50192,2,NA,,,south reef 30 North,7.9,,Belize,D
+BZ39,NEW20_S20_L001_R1_001_GCTT.nosymbio.fastq.bam,BZDZ,SSID,,,87.16,291197,2,NA,,,Lagoon Reef,5.9,,Belize,D
+BZ6,NEW22_S22_L001_R1_001_ACCA.nosymbio.fastq.bam,BZDZ,SSID,,,88.41,201904,2,NA,,,cbc 30 South,9.7,,Belize,H
+BZ19,NEW22_S22_L001_R1_001_AGTG.nosymbio.fastq.bam,BZDZ,SSID,,,88.2,373765,2,NA,,,south reef 30 North,9.1,,Belize,D
+BZ35,NEW22_S22_L001_R1_001_CATC.nosymbio.fastq.bam,BZDZ,SSID,,,87.26,54582,2,NA,,,cbc House reef,3.5,,Belize,D
+BZ50,NEW22_S22_L001_R1_001_GCTT.nosymbio.fastq.bam,BZDZ,SSID,,,87.02,305621,2,NA,,,Lagoon reef,5.7,,Belize,H
+BZ36,NEW22_S22_L001_R1_001_GTGA.nosymbio.fastq.bam,BZDZ,SSID,,,82.15,143574,2,NA,,,cbc house reef,2.8,,Belize,H
+BZ27,NEW24_S24_L001_R1_001_TCAG.nosymbio.fastq.bam,BZDZ,SSID,,,94.67,76343,2,NA,,,south reef 30 North,7.9,,Belize,D
+BZ35,NEW8_S8_L001_R1_001_CATC.nosymbio.fastq.bam,BZDZ,SSID,,,86.9,109897,2,NA,,,cbc house reef,3.5,,Belize,D
+BZ36,NEW8_S8_L001_R1_001_GTGA.nosymbio.fastq.bam,BZDZ,SSID,,,87.01,346575,2,NA,,,cbc house reef,2.8,,Belize,H
+I3I,REF1-MullenDavies_S1_AGTG.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,NA,NA,NA,NA,NA,NA,Cristobal Island,NA,1,Panama,NA
+85,REF20_S20_L001_R1_001_CTAC.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,89.23,NA,2,NA,NA,NA,Cristobal Island,3,1,Panama,NA
+164,REF21_S21_L001_R1_001_GACT.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,88.98,NA,2,NA,NA,NA,Hospital Point,3,1,Panama,NA
+162,REF21_S21_L001_R1_001_TCAC.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,88.59,NA,2,NA,NA,NA,Hospital Point,2,1,Panama,NA
+81,REF25_S25_L001_R1_001_ACCA.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,88.8,NA,2,NA,NA,NA,Cristobal Island,3,1,Panama,NA
+80,REF25_S25_L001_R1_001_AGAC.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,88.83,NA,2,NA,NA,NA,Cristobal Island,3,1,Panama,NA
+73,REF25_S25_L001_R1_001_TGGT.nosymbio.fastq.bam,PanamaREF,SSID,NA,74,89.21,NA,2,NA,NA,y,Cristobal Island,3,2,Panama,NA
+298,REF25_S25_L001_R1_001_TGTC.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,58.99,NA,2,NA,NA,NA,Cristobal Island,26,2,Panama,NA
+291,REF26_S26_L001_R1_001_ACCA.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,88.88,NA,2,NA,NA,NA,Cristobal Island,37,3,Panama,NA
+272,REF26_S26_L001_R1_001_AGAC.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,88.84,NA,2,NA,NA,NA,Cristobal Island,40,3,Panama,NA
+I2I,REF4-MullenDavies_S4_ACCA.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,NA,NA,NA,NA,NA,NA,STRI point,NA,3,Panama,NA
+149,REFG05_BC__S9_L002_R1_001_GACT.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,79.49,110176006,1,NA,NA,NA,Hospital Point,5,1,Panama,NA
+66,REFG05_BC__S9_L002_R1_001_TCAC.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,88.46,143561277,1,NA,NA,NA,Cristobal Island,3,1,Panama,NA
+77,REFG06_BC__S10_L002_R1_001_GACT.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,89.03,150124667,1,NA,NA,NA,Cristobal Island,3,1,Panama,NA
+54,REFG06_BC__S10_L002_R1_001_TCAC.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,90.2,127282300,1,NA,NA,NA,STRI point,23,2,Panama,NA
+101,REFG08_BC__S12_L002_R1_001_TGTC.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,90.16,85779982,1,NA,NA,NA,Cristobal Island,33,3,Panama,NA
+116,REFG14_BC__S16_L002_R1_001_AGTG.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,88.84,101487845,1,NA,NA,NA,Hospital Point,34,2,Panama,NA
+174,REFG14_BC__S16_L002_R1_001_GTGA.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,91.16,118692405,1,NA,NA,NA,Punta Donato,8,2,Panama,NA
+132,REFG15_BC__S17_L002_R1_001_CTAC.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,90.77,105019978,1,NA,NA,NA,Hospital Point,24,2,Panama,NA
+141,REFG15_BC__S17_L002_R1_001_TGGT.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,90.98,107324741,1,NA,NA,NA,Hospital Point,6,2,Panama,NA
+188,REFG16_BC__S18_L002_R1_001_ACCA.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,88.41,122305727,1,NA,NA,NA,Punta Donato,8,2,Panama,NA
+176,REFG16_BC__S18_L002_R1_001_GACT.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,90.54,120046680,1,NA,NA,NA,Punta Donato,8,2,Panama,NA
+42,REFILL-BC24_S21_L002_R1_001_CTAC.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,89.91,127161357,1,NA,NA,NA,STRI point,12,2,Panama,NA
+104,REFILL-BC24_S21_L002_R1_001_GTGA.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,90.58,90065745,1,NA,NA,NA,Cristobal Island,35,3,Panama,NA
+169,REFILL-BC26_S3_L002_R1_001_TGGT.nosymbio.fastq.bam,PanamaREF,SSID,NA,10,89.52,118359925,1,NA,NA,NA,Hospital Point,2,1,Panama,NA
+109,REFILL-BC27_S22_L002_R1_001_CATC.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,56.93,94608125,1,NA,NA,NA,Cristobal Island,31,2,Panama,NA
+124,REFILL-BC27_S22_L002_R1_001_GTGA.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,88.79,56243104,1,NA,NA,NA,Hospital Point,29,2,Panama,NA
+209,REFILL-BC30_S23_L002_R1_001_AGAC.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,91.57,81049509,1,NA,NA,NA,Punta Donato,10,2,Panama,NA
+201,REFILL-BC32_S20_L002_R1_001_AGAC.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,91.34,77766878,1,NA,NA,NA,Punta Donato,9,2,Panama,NA
+108,REFILL-BC32_S20_L002_R1_001_TGGT.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,90.21,50097816,1,NA,NA,NA,Cristobal Island,35,3,Panama,NA
+129,REFILL-BC38_S15_L002_R1_001_TGTC.nosymbio.fastq.bam,PanamaREF,SSID,NA,NA,90.21,50097816,1,NA,NA,NA,Cristobal Island,35,3,Panama,NA

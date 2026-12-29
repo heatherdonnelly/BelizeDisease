@@ -1,0 +1,16 @@
+bam,SampleID,Site,HealthState,Depth,Lineage
+11.sorted.bam,B11,cbc 30 South,D,10.3,2
+13.sorted.bam,B13,cbc 30 South,D,10.2,2
+24.sorted.bam,B24,south reef 30 North,H,9.1,2
+30.sorted.bam,B30,south reef 30 North,H,10.7,1
+32.sorted.bam,B32,south reef 30 North,H,10.4,2
+359.sorted.bam,359,CI,NA,NA,1
+37.sorted.bam,B37,cbc house reef,D,2.9,1
+45.sorted.bam,B45,Lagoon Reef,D,6.6,2
+48.sorted.bam,B48,Lagoon Reef,D,5.8,1
+49.sorted.bam,B49,Lagoon Reef,H,5.6,1
+58.sorted.bam,B58,south reef 60 central,H,13.7,2
+60.sorted.bam,B60,House reef,D,3.9,2
+8.sorted.bam,B8,cbc 30 South,H,10.4,2
+HP39.sorted.bam,HP39,HP,NA,NA,2
+SP1.sorted.bam,SP1,SP,NA,NA,3
